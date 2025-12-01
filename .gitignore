@@ -1,0 +1,46 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Diretórios de build e cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# venvs criadas pelo uv
+.venv/
+.uv/
+
+# Cache do uv
+.uv_cache/
+.uv_tooling/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# VSCode
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
