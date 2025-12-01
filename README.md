@@ -1,6 +1,6 @@
 # Capa da Invisibilidade – OpenCV (Python)
 
-Efeito de *capa da invisibilidade* usando visão computacional.
+Efeito de *capa da invisibilidade* usando processamento de imagem.
 A aplicação detecta a cor vermelha na imagem da webcam e substitui essas regiões pelo fundo capturado previamente.
 
 ## 📂 Estrutura do Projeto
